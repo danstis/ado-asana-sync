@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: PR Agent action step
         id: pragent
-        uses: Codium-ai/pr-agent@4cde855327df6ae430543c3a4f69e126844d9325 # main
+        uses: Codium-ai/pr-agent@7d2f080b63e2cd0d8f783491baac9e6b89b834e2 # main
         env:
           OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
